@@ -1,0 +1,16 @@
+{
+  "name": "yxp-training-env",
+  "version": "0.1.0",
+  "private": true,
+  "description": "弈仙牌离线八人训练环境与天梯回放核验",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=24.19.0"
+  },
+  "scripts": {
+    "demo": "node examples/demo.js",
+    "simulate": "node cli.js",
+    "test": "node --test --test-isolation=none --test-timeout=50000 test/八人规则.test.cjs test/演练测试.cjs test/整局核验.test.cjs test/接口.test.cjs"
+  }
+}
